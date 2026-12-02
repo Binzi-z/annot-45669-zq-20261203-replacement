@@ -1,0 +1,29 @@
+{
+  "rental": {
+    "start": 3,
+    "duration": 7
+  },
+  "rules": [
+    {
+      "id": "A",
+      "days": 2,
+      "cents": 127
+    },
+    {
+      "id": "B",
+      "days": 3,
+      "cents": 201
+    }
+  ],
+  "weeklyCredits": [
+    {
+      "id": "w1",
+      "count": 1
+    }
+  ],
+  "events": [
+    "quote",
+    "confirm",
+    "competing-confirm"
+  ]
+}
